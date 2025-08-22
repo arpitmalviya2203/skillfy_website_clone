@@ -1,0 +1,441 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.main-webpage{
+    max-width: 100%;
+    /* width: 100vw; */
+    /* height: 500vh; */
+    margin:0 auto;
+    position:relative;
+}
+
+.navbar-container{
+    width:100%;
+    height:90px;
+    margin:0 auto;
+}
+
+.navbar{
+    width:96%;
+    height:100%;
+    margin:0 auto;
+    display:flex;
+    flex-wrap: wrap;
+    justify-content:space-between;
+    align-items: center;
+    background-color: red;
+    /* position:absolute; */
+}
+
+.logo{
+    width: 12%;
+    height: 50%;
+    display: flex;
+    justify-content: left;
+    background-color: aquamarine;
+}
+
+#logo-image{
+    width: 50px;
+    height: 30px;
+}
+
+.navbar-without-logo{
+    width: 85%;
+    height: 50%;
+    display:flex;
+    flex-wrap: wrap;
+    justify-content:space-between;
+    align-items: baseline;
+    /* background-color: bisque; */
+}
+
+.left-part-navbar{
+    width: 40%;
+    height: 100%;
+    display:flex;
+    flex-wrap: wrap;
+    justify-content:space-between;
+    align-items:last baseline;
+    /* background-color: greenyellow; */
+}
+
+.right-part-navbar{
+    width: 40%;
+    display:flex;
+    flex-wrap: wrap;
+    justify-content:space-between;
+    align-items:center;
+    /* background-color: black; */
+}
+
+#user-icon{
+    height:40px;
+    width: 40px;
+}
+
+.banner-homepage{
+    width:96%;
+    height:120vh;
+    /* height:auto; */
+    margin:0 auto;
+    display:flex;
+    flex-wrap: wrap;
+    justify-content:space-between;
+    align-items: center;
+    /* background-color:blue; */
+}
+
+.banner-left-part{
+    width:50%;
+    display:flex;
+    flex-wrap: wrap;
+}
+
+.quote-heading{
+    font-size: 3rem;
+    font-family:IBM Plex Sans, sans-serif;
+}
+
+.application-sources{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content:left;
+    gap:30px;
+}
+
+.banner-right-part{
+    width:45%;
+}
+
+#banner-image{
+    /* width:400px; */
+    width:100%;
+    height:480px;
+    
+}
+
+.featured-courses{
+    width: 100%;
+    height:250vh;
+    height:auto;
+    display: flex;
+    margin: 0 auto;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+    background-color: blanchedalmond;
+}
+
+.featured-courses-heading{
+    width: 98%;
+    height:5%;
+    display: flex;
+    gap:10px;
+    justify-content: left;
+    align-items: center;
+    /* background-color: blanchedalmond; */
+    font-size: 2rem;
+    font-weight: bold;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif ;
+}
+
+.featured-courses-list{
+    width: 100%;
+    height:80%;
+    margin:0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    align-content: center;
+    gap:30px;
+    
+    /* background-color: aqua; */
+}
+
+.course-disc-box{
+    width:30%;
+    height:28%;
+    margin:0 auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    border-radius: 10px;
+    align-items: center;
+    background-color: rgb(223, 226, 229);
+}
+
+#course-disc-image{
+    width:95%;
+    height:55%
+    /* fit-content; */
+
+}
+
+.course-duration{
+    width:95%;
+    height:15%;
+    margin:0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.course-info{
+    width:95%;
+    height:15%;
+    margin:0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.course-join-comp-btn{
+    width:95%;
+    height:15%;
+    margin:0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+.explore-all-course-btn{
+    width: 98%;
+    height:4%;
+    display: flex;
+    justify-content: center;
+    /* background-color: rgb(233, 245, 0); */
+    font-size: 2rem;
+    font-weight: bold;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif ;
+}
+
+button{
+    background-color: rgb(115, 30, 199);
+    border-radius: 11%;
+    color:white;
+}
+
+.democratizing-learning-container{
+    width:100%;
+    height:150vh;
+}
+
+.democratizing-learning{
+    width:100%;
+    height:100%;
+    /* height:auto; */
+    margin:0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content:space-between;
+    background-color: rgb(0, 3, 85);
+}
+
+.learn-image-outer{
+    width:50%;
+    height:90%;
+    margin:0 auto;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+#learn-image{
+    width:100%;
+    height:100%;
+}
+
+.democratizing-part-two{
+    width: 50%;
+    height:100%;
+    /* display: flex; */
+    margin:0 auto;
+    justify-content: center;
+    align-items: center;
+}
+
+.democratizing-part-two-inner{
+    width:80%;
+    height:100%;
+    margin:0 auto;
+    justify-content: center;
+    align-content: center;
+    color:white
+}
+
+#learn-head-one{
+    font-size: 3rem;
+}
+
+#learn-head-two{
+    font-size: 2.5rem;
+    font-weight: bold;
+}
+
+.learn-heading{
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.become-educator-container{
+    width: 100%;
+    height:120vh;
+}
+
+.educator-section{
+    width:100%;
+    height:100%;
+    margin:0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content:space-between;
+    align-items: center;
+    background-color: white;
+    position: relative;
+}
+
+.educator-part-one-container{
+    width: 64%;
+    height:40%;
+}
+
+.educator-part-one{
+    width: 95%;
+    height:100%;
+    /* display: flex; */
+    margin:0 auto;
+    /* justify-content: center; */
+    align-items: center; 
+    /* background-color: red;   */
+}
+
+#educator-heading{
+    font-size: 3rem;
+}
+
+#educator-green{
+    color:rgb(53, 207, 53)
+}
+
+.educator-para{
+    font-size: 1.5rem;
+    /* font-weight: bold; */
+}
+
+.educator-part-second{
+    width:35%;
+    height:95%;
+    margin:0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    /* background-color: blue; */
+}
+#educator-side-image{
+    width:100%;
+    height:100%;
+}
+
+.educator-part-third{
+    height: 17%;
+    width:100%;
+    position:absolute;
+    bottom:0px;
+    /* background-color: blue; */
+
+}
+#educator-down-image{
+    height: 100%;
+    width:70%;
+    /* background-color: red; */
+}
+
+.footer{
+    height:65vh;
+    width:96%;
+    margin:0 auto;
+    /* display: flex;
+    justify-content: space-between; */
+    background-color:rgb(29, 27, 27) ;
+}
+
+.footer-inside-upper{
+    height:80%;
+    width:100%;
+    margin:0 auto;
+    display: flex; 
+    justify-content: space-between;
+    background-color:rgb(228, 242, 103) ;
+}
+
+.footer-left{
+    height:100%;
+    width:85%;
+    margin:0 auto;
+    display: flex;
+    justify-content:left;
+    
+    /* justify-content: space-between; */
+    background-color:rgb(224, 30, 30) ;
+}
+
+.footer-left-1{
+    height:90%;
+    width:25%;
+    margin:0 auto;
+    display: flex;
+    flex-direction: column;
+    justify-content:center;
+    align-items: center;
+    align-content: center;
+    background-color: greenyellow;
+}
+
+.footer-left-2{
+    height:90%;
+    width:25%;
+    margin:0 auto;
+    display: flex;
+    flex-direction: column;
+    justify-content:center;
+    /* align-items: center; */
+    align-content: center;
+    background-color: rgb(197, 54, 104);
+}
+
+.footer-left-2-links{
+    display:flex;
+    flex-direction: column;
+    justify-content:center;
+    /* align-items: center; */
+    /* align-content: center; */
+    row-gap: 10px;
+}
+
+.footer-right{
+    height:100%;
+    width:15%;
+    margin:0 auto;
+    display: flex;
+    flex-direction: column;
+    justify-content:center;
+    align-items: center;
+    align-content: center;
+    row-gap: 20px;
+    background-color:rgb(49, 216, 155) ;
+}
+
+.copyright-bottom{
+    height: 20%;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    color:gray;
+}
